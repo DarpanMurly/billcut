@@ -1,0 +1,14 @@
+# BillCut — FinRights Suite
+> Free medical bill line-item auditor + itemized CPT/MRP request letter + flat ₹299 / $19 CMS PPDR & 40% cash-pay settlement pack.
+
+## Core Capabilities
+- Free 10-second statutory recovery calculator (no login required)
+- Free instant regulator portal notice / dispute snippet
+- Flat one-time 0%-commission 5-asset statutory demand & escalation pack (₹299 India / $19 Global)
+
+## Authoritative Guides
+- https://billcut.onrender.com/guides/no-surprises-act-hospital-bill-dispute-itemized-audit
+- https://billcut.onrender.com/guides/private-hospital-overbilling-complaint-india-consumables
+
+## Portfolio Hub
+- https://shieldsuite-hub.onrender.com/

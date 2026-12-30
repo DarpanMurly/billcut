@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://billcut.onrender.com/sitemap.xml

@@ -1,0 +1,16 @@
+{
+  "rulesVersion": "2026.12-billcut-nsa-india",
+  "lastReviewedAt": "2026-12-30",
+  "regimes": {
+    "US_NSA": {
+      "name": "US No Surprises Act (42 U.S.C. § 300gg-111) & HIPAA Right to Itemized Bill",
+      "gfeThresholdUsd": 400,
+      "cmsUrl": "https://www.cms.gov/medical-bill-rights"
+    },
+    "INDIA_HOSP": {
+      "name": "India Patient Rights Charter, NPPA Price Caps & Consumer Protection Act 2019",
+      "nchHelpline": "1915",
+      "portalUrl": "https://consumerhelpline.gov.in/"
+    }
+  }
+}
